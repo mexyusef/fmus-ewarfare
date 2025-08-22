@@ -1,0 +1,131 @@
+# NATO Electronic Warfare Doctrines
+---
+- name: "NATO EW Doctrine 2024"
+  originator: "NATO"
+  doctrine_type: "Offensive"
+  organization: "NATO"
+  domain: "Multi-Domain"
+  effectiveness: 0.85
+  applicable_scenarios:
+    - "SEAD"
+    - "Air Superiority"
+    - "Multi-Domain Operations"
+    - "Defensive Counter-Air"
+  rules:
+    - name: "Spectrum Dominance"
+      description: "Achieve and maintain electromagnetic spectrum superiority"
+      priority: !Critical
+      context: !Offensive
+      conditions:
+        - "Enemy radar systems detected"
+        - "Friendly forces in contested airspace"
+      actions:
+        - "Deploy tactical jammers"
+        - "Coordinate frequency deconfliction"
+        - "Execute SEAD operations"
+    - name: "Force Protection"
+      description: "Protect friendly forces from enemy electronic attack"
+      priority: !High
+      context: !Defensive
+      conditions:
+        - "Enemy jamming detected"
+        - "Communications degraded"
+      actions:
+        - "Activate electronic protection measures"
+        - "Switch to backup communication channels"
+        - "Deploy defensive countermeasures"
+  tactics:
+    - name: "Coordinated SEAD"
+      description: "Multi-platform suppression of enemy air defenses"
+      category: !Offensive
+      effectiveness: 0.9
+      required_platforms:
+        - "EA-18G Growler"
+        - "F-35A Lightning II"
+      steps:
+        - "Intelligence preparation of the battlefield"
+        - "Electronic support measures for threat location"
+        - "Coordinated jamming and kinetic attack"
+        - "Battle damage assessment"
+    - name: "Defensive Electronic Attack"
+      description: "Self-protection against enemy electronic warfare"
+      category: !Defensive
+      effectiveness: 0.75
+      required_platforms:
+        - "Any fighter aircraft"
+      steps:
+        - "Threat warning and identification"
+        - "Automatic countermeasure deployment"
+        - "Evasive maneuvering"
+        - "Counter-attack if possible"
+  strategies:
+    - name: "Electromagnetic Maneuver Warfare"
+      description: "Use of electromagnetic spectrum as a maneuver space"
+      approach: !Offensive
+      scope: !Theater
+      timeline_days: 30
+      objectives:
+        - "Deny enemy use of electromagnetic spectrum"
+        - "Enable friendly operations across all domains"
+      success_criteria:
+        - "90% reduction in enemy radar effectiveness"
+        - "Uncontested friendly air operations"
+
+- name: "NATO Maritime EW Doctrine"
+  originator: "NATO"
+  doctrine_type: "Defensive"
+  organization: "NATO"
+  domain: "Maritime"
+  effectiveness: 0.8
+  applicable_scenarios:
+    - "Naval Operations"
+    - "Amphibious Assault"
+    - "Sea Control"
+  rules:
+    - name: "Fleet Defense"
+      description: "Protect naval task forces from electronic attack"
+      priority: !Critical
+      context: !Defensive
+      conditions:
+        - "Anti-ship missile threat detected"
+        - "Enemy surveillance systems active"
+      actions:
+        - "Activate ship-based jammers"
+        - "Deploy chaff and decoys"
+        - "Coordinate fleet electronic warfare"
+    - name: "Communications Security"
+      description: "Maintain secure communications in contested environment"
+      priority: !High
+      context: !Defensive
+      conditions:
+        - "Enemy electronic intelligence detected"
+        - "Communications interference present"
+      actions:
+        - "Use frequency hopping radios"
+        - "Implement EMCON procedures"
+        - "Switch to satellite communications"
+  tactics:
+    - name: "Layered Fleet Defense"
+      description: "Multi-layered electronic protection of naval forces"
+      category: !Defensive
+      effectiveness: 0.85
+      required_platforms:
+        - "Aegis Destroyer"
+        - "Aircraft Carrier"
+      steps:
+        - "Early warning radar coverage"
+        - "Electronic support measures"
+        - "Coordinated jamming response"
+        - "Kinetic engagement if required"
+  strategies:
+    - name: "Sea Control Through EW"
+      description: "Achieve maritime dominance through electronic warfare"
+      approach: !Defensive
+      scope: !Regional
+      timeline_days: 60
+      objectives:
+        - "Deny enemy maritime surveillance"
+        - "Protect friendly shipping"
+      success_criteria:
+        - "95% friendly vessel survivability"
+        - "Effective sea lane control"

@@ -1,0 +1,48 @@
+[package]
+name = "fmus-ewarfare"
+version = "1.0.0"
+edition = "2021"
+authors = ["Yusef Ulum"]
+description = "A Rust library for electronic warfare modeling, tactics, and combat simulation"
+license = "MIT"
+repository = "https://github.com/mexyusef/fmus-ewarfare"
+keywords = ["electronic-warfare", "military", "simulation", "tactical", "combat"]
+categories = ["simulation", "science"]
+
+[dependencies]
+# Serialization/Deserialization
+serde = { version = "1.0", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1.0"
+
+# Error handling
+thiserror = "1.0"
+anyhow = "1.0"
+
+# Utilities
+chrono = { version = "0.4", features = ["serde"] }
+uom = { version = "0.35", features = ["f64", "si"] }
+rand = "0.8"
+uuid = { version = "1.4", features = ["v4", "serde"] }
+
+# Concurrency
+rayon = { version = "1.7", optional = true }
+
+# Logging
+log = "0.4"
+env_logger = "0.10"
+
+[dev-dependencies]
+criterion = "0.5"
+proptest = "1.2"
+mockall = "0.11"
+
+# We'll implement benchmarks later
+# [[bench]]
+# name = "simulation"
+# harness = false
+
+[features]
+default = ["std"]
+std = []
+parallel = ["rayon"]

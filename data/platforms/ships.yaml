@@ -1,0 +1,171 @@
+# Naval ship platforms for electronic warfare simulation
+---
+- !Ship
+  name: "USS Arleigh Burke"
+  country: "USA"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 50000.0
+      available_power_kw: 7500.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 8300.0
+      max_speed_kmh: 56.0
+      stealth_factor: 0.4
+    displacement_tons: 9200.0
+    max_crew: 323
+    propulsion_type: "Gas Turbine"
+    armor_thickness_mm: 25.0
+
+- !Ship
+  name: "USS Gerald R. Ford"
+  country: "USA"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 100000.0
+      available_power_kw: 13800.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 18500.0
+      max_speed_kmh: 56.0
+      stealth_factor: 0.3
+    displacement_tons: 100000.0
+    max_crew: 4539
+    propulsion_type: "Nuclear"
+    armor_thickness_mm: 200.0
+
+- !Ship
+  name: "HMS Queen Elizabeth"
+  country: "UK"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 70000.0
+      available_power_kw: 9000.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 18500.0
+      max_speed_kmh: 46.0
+      stealth_factor: 0.3
+    displacement_tons: 65000.0
+    max_crew: 1600
+    propulsion_type: "Gas Turbine"
+    armor_thickness_mm: 150.0
+
+- !Ship
+  name: "Admiral Kuznetsov"
+  country: "Russia"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 60000.0
+      available_power_kw: 8000.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 15000.0
+      max_speed_kmh: 58.0
+      stealth_factor: 0.2
+    displacement_tons: 58500.0
+    max_crew: 1960
+    propulsion_type: "Steam Turbine"
+    armor_thickness_mm: 100.0
+
+- !Ship
+  name: "Type 055 Destroyer"
+  country: "China"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 40000.0
+      available_power_kw: 6000.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 9000.0
+      max_speed_kmh: 56.0
+      stealth_factor: 0.6
+    displacement_tons: 13000.0
+    max_crew: 310
+    propulsion_type: "Gas Turbine"
+    armor_thickness_mm: 30.0
+
+- !Ship
+  name: "FREMM Frigate"
+  country: "France"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 25000.0
+      available_power_kw: 4000.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 11100.0
+      max_speed_kmh: 50.0
+      stealth_factor: 0.5
+    displacement_tons: 6700.0
+    max_crew: 145
+    propulsion_type: "Diesel-Electric"
+    armor_thickness_mm: 20.0
+
+- !Ship
+  name: "Sachsen-class Frigate"
+  country: "Germany"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 20000.0
+      available_power_kw: 3500.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 7400.0
+      max_speed_kmh: 52.0
+      stealth_factor: 0.4
+    displacement_tons: 5690.0
+    max_crew: 230
+    propulsion_type: "Gas Turbine"
+    armor_thickness_mm: 15.0
+
+- !Ship
+  name: "Kirov-class Battlecruiser"
+  country: "Russia"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 80000.0
+      available_power_kw: 12000.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 18500.0
+      max_speed_kmh: 59.0
+      stealth_factor: 0.1
+    displacement_tons: 26396.0
+    max_crew: 759
+    propulsion_type: "Nuclear"
+    armor_thickness_mm: 76.0
+
+- !Ship
+  name: "Zumwalt-class Destroyer"
+  country: "USA"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 35000.0
+      available_power_kw: 78000.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 9260.0
+      max_speed_kmh: 56.0
+      stealth_factor: 0.8
+    displacement_tons: 15656.0
+    max_crew: 147
+    propulsion_type: "Electric"
+    armor_thickness_mm: 40.0
+
+- !Ship
+  name: "Constellation-class Frigate"
+  country: "USA"
+  capabilities:
+    platform_capabilities:
+      max_payload_kg: 22000.0
+      available_power_kw: 3200.0
+      max_altitude_meters: 0.0
+      min_altitude_meters: 0.0
+      max_range_km: 11100.0
+      max_speed_kmh: 48.0
+      stealth_factor: 0.5
+    displacement_tons: 7291.0
+    max_crew: 200
+    propulsion_type: "Diesel-Electric"
+    armor_thickness_mm: 25.0

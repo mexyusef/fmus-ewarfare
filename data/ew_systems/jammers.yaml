@@ -1,0 +1,185 @@
+# Electronic warfare jamming systems
+---
+- name: "AN/ALQ-99 Tactical Jamming System"
+  description: "High-power tactical jamming pod for EA-18G Growler"
+  system_type: "Tactical Jammer"
+  capabilities:
+    - !Jamming
+      jamming_techniques:
+        - !NoiseJamming Broadband
+        - !BarrageJamming
+        - !SpotJamming
+      effective_range: 150.0
+      power_levels: []
+      frequency_ranges: []
+  power_output:
+    value: 10000.0
+    unit: "watts"
+  power_outputs:
+    - value: 10000.0
+      unit: "watts"
+    - value: 5000.0
+      unit: "watts"
+  frequency_ranges:
+    - min_frequency:
+        value: 2000000000.0
+        unit: "Hz"
+      max_frequency:
+        value: 18000000000.0
+        unit: "Hz"
+  power_levels: []
+  platform: "EA-18G Growler"
+  compatible_platforms:
+    - "EA-18G Growler"
+    - "F/A-18 Super Hornet"
+  specifications:
+    weight_kg: "340"
+    power_consumption_kw: "15"
+    cooling_type: "Liquid"
+
+- name: "AN/ALQ-131 ECM Pod"
+  description: "Self-protection electronic countermeasures pod"
+  system_type: "Self-Protection Jammer"
+  capabilities:
+    - !Jamming
+      jamming_techniques:
+        - !NoiseJamming Spot
+        - !DeceptiveJamming
+      effective_range: 50.0
+      power_levels: []
+      frequency_ranges: []
+  power_output:
+    value: 2000.0
+    unit: "watts"
+  power_outputs:
+    - value: 2000.0
+      unit: "watts"
+  frequency_ranges:
+    - min_frequency:
+        value: 6000000000.0
+        unit: "Hz"
+      max_frequency:
+        value: 20000000000.0
+        unit: "Hz"
+  power_levels: []
+  platform: null
+  compatible_platforms:
+    - "F-16 Fighting Falcon"
+    - "F-15 Eagle"
+    - "A-10 Thunderbolt II"
+  specifications:
+    weight_kg: "120"
+    power_consumption_kw: "3"
+    cooling_type: "Air"
+
+- name: "Khibiny Electronic Warfare System"
+  description: "Russian wingtip electronic warfare pods"
+  system_type: "Self-Protection Jammer"
+  capabilities:
+    - !Jamming
+      jamming_techniques:
+        - !NoiseJamming Broadband
+        - !DeceptiveJamming
+      effective_range: 80.0
+      power_levels: []
+      frequency_ranges: []
+  power_output:
+    value: 3000.0
+    unit: "watts"
+  power_outputs:
+    - value: 3000.0
+      unit: "watts"
+  frequency_ranges:
+    - min_frequency:
+        value: 8000000000.0
+        unit: "Hz"
+      max_frequency:
+        value: 12000000000.0
+        unit: "Hz"
+  power_levels: []
+  platform: "Su-35S"
+  compatible_platforms:
+    - "Su-35S"
+    - "Su-30"
+    - "Su-34"
+  specifications:
+    weight_kg: "200"
+    power_consumption_kw: "5"
+    cooling_type: "Air"
+
+- name: "AN/SLQ-32 SEWIP"
+  description: "Surface Electronic Warfare Improvement Program"
+  system_type: "Naval EW System"
+  capabilities:
+    - !Jamming
+      jamming_techniques:
+        - !NoiseJamming Broadband
+        - !BarrageJamming
+      effective_range: 200.0
+      power_levels: []
+      frequency_ranges: []
+    - !ElectronicSupport
+      detection_range: 300.0
+      monitored_frequency_ranges: []
+  power_output:
+    value: 50000.0
+    unit: "watts"
+  power_outputs:
+    - value: 50000.0
+      unit: "watts"
+    - value: 25000.0
+      unit: "watts"
+  frequency_ranges:
+    - min_frequency:
+        value: 500000000.0
+        unit: "Hz"
+      max_frequency:
+        value: 40000000000.0
+        unit: "Hz"
+  power_levels: []
+  platform: null
+  compatible_platforms:
+    - "USS Arleigh Burke"
+    - "USS Gerald R. Ford"
+    - "Zumwalt-class Destroyer"
+  specifications:
+    weight_kg: "2000"
+    power_consumption_kw: "75"
+    cooling_type: "Liquid"
+
+- name: "SPECTRA Electronic Warfare Suite"
+  description: "Integrated electronic warfare system for Rafale"
+  system_type: "Integrated EW Suite"
+  capabilities:
+    - !Jamming
+      jamming_techniques:
+        - !NoiseJamming Spot
+        - !DeceptiveJamming
+      effective_range: 100.0
+      power_levels: []
+      frequency_ranges: []
+    - !ElectronicSupport
+      detection_range: 250.0
+      monitored_frequency_ranges: []
+  power_output:
+    value: 5000.0
+    unit: "watts"
+  power_outputs:
+    - value: 5000.0
+      unit: "watts"
+  frequency_ranges:
+    - min_frequency:
+        value: 2000000000.0
+        unit: "Hz"
+      max_frequency:
+        value: 18000000000.0
+        unit: "Hz"
+  power_levels: []
+  platform: "Rafale C"
+  compatible_platforms:
+    - "Rafale C"
+    - "Rafale M"
+  specifications:
+    weight_kg: "150"
+    power_consumption_kw: "8"
+    cooling_type: "Air"
